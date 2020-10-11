@@ -11,3 +11,6 @@
 
 ### Model Selection
 * [Autoregressive Models](https://otexts.com/fpp2/AR.html)
+
+### Building our Dashboard
+* [Tableau Embedded Analytics Playbook](https://tableau.github.io/embedding-playbook/)
