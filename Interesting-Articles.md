@@ -1,4 +1,4 @@
 # Interesting Articles 
-**This wiki is for organizing all of the articles we've collected around our topic and various kinds of analyses and ML methodologies.**
+**This wiki page is for organizing all of the articles we've collected around our topic and various kinds of analyses and ML methodologies.**
 
 * 
