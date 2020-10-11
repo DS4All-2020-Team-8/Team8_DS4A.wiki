@@ -12,7 +12,7 @@ This post contains links to each set of project instructions and all of the deli
 * [Project Proposals](https://docs.google.com/document/d/1OmYnQfxdTr4ITPMiTtehdBxpH5TTknzrhdWg4KmNm3A/edit?usp=sharing)
 * [Project Outline](https://docs.google.com/document/d/1r8DxIWlg21mtYxwTBZESCy0EyS7QfLn6-RJrcyW9NPY/edit?usp=sharing)
 * [Draft Report](https://docs.google.com/document/d/1BXluzJ6-g0Z0sqaG9Hq4L2cdY3d0oXWgcaSeV3NkMeA/edit?usp=sharing)
-* Final Report (In Progress - [View our Project Board](https://github.com/DS4All-2020-Team-8/Team8_DS4A/projects/2))
+* [Final Report](https://docs.google.com/document/d/1Jh_cfcLjdf2_NI-5oXWK5_JdIMLyEpap12HYI3lRO0E/edit?usp=sharing) 
 * Final Presentation (In Progress - [View our Project Board](https://github.com/DS4All-2020-Team-8/Team8_DS4A/projects/1))
 
 [Our Shared Google Drive](https://drive.google.com/drive/folders/1-3SyVUMC4jet0f9ZvLDTqh-mMOnc_VS0?usp=sharing)
